@@ -9,8 +9,8 @@ one line, no trailing newline.
 import os
 
 SENTENCE = (
-    "Somewhere out there, a stranger is hoping you have a good day "
-    "\u2014 and today, that stranger is me, so consider it officially wished."
+    "I was saving my best smile for someone special, and then you walked "
+    "past, so here it is \u2014 no refunds, no exchanges, yours to keep."
 )
 
 

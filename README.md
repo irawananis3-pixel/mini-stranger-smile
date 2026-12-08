@@ -12,7 +12,7 @@ Running `main.py` writes exactly one original sentence to
 `$MAKEFUN_OUTPUT_DIR/entry.txt` (default `/output`): UTF-8, one line,
 no trailing newline.
 
-> Somewhere out there, a stranger is hoping you have a good day — and today, that stranger is me, so consider it officially wished.
+> I was saving my best smile for someone special, and then you walked past, so here it is — no refunds, no exchanges, yours to keep.
 
 ## Run it
 
